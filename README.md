@@ -14,6 +14,14 @@ Siber güvenlik · Ağ güvenliği · Kriptografi · Web teknolojileri
 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
+## 🤖 Yapay zeka ve üretken araçlar
+
+![Higgsfield](https://img.shields.io/badge/Higgsfield-7C3AED?style=for-the-badge) ![Codex](https://img.shields.io/badge/Codex-10A37F?style=for-the-badge) ![GPT](https://img.shields.io/badge/GPT-10A37F?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
+
+Higgsfield ile görsel ve video üretiminde yarı profesyonelim. Görsel ve video üretim araçlarını çok iyi kullanıyorum.
+
+Codex, GPT, Gemini ve Claude'u etkin kullanıyorum.
+
 ## 🎓 Eğitim
 
 **Anadolu Üniversitesi** — Görsel İletişim Tasarımı, lisans (Açıköğretim)
