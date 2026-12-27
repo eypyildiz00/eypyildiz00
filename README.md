@@ -28,3 +28,6 @@ Codex, GPT, Gemini ve Claude'u etkin kullanıyorum.
 
 **İstanbul Atlas Üniversitesi** — Bilişim Güvenliği ve Teknolojisi (önceki eğitim)
 
+## 🌐 Web sitesi
+
+[eyupcanyildiz.netlify.app](https://eyupcanyildiz.netlify.app)
